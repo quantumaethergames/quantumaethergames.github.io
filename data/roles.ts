@@ -128,23 +128,13 @@ export const roles: Role[] = [
         ],
         about:
             "We're looking for a 3D Generalist, one of two new artist roles, to translate the visual world of Omnivores Rule into game assets. Omnivores Rule is a Moebius-inspired alien ecosystem game rendered in a hand-drawn, procedurally-informed style, with an interconnected, non-extractive biosphere at its center.\n\nYou'll take concept art and design documents and turn them into optimized 3D assets, with an emphasis on silhouette, form, and rigging rather than detailed texturing or materials. You'll work closely with the Creative Technologist, the concept artist, and the Motion Graphics / Technical Artist to keep the visual language consistent from page to screen to gameplay.",
-        responsibilityGroups: [
-            {
-                title: '3D Generalist',
-                items: [
-                    'Translate concept art for ~5 levels/environments into optimized, game-ready 3D assets (flora, fauna, robotic and other “living” elements, terrain, and set pieces). 1–3 key creature assets per level, totaling 10.',
-                    'An emphasis on silhouette, form, and rigging rather than detailed texturing or materials.',
-                ],
-            },
-            {
-                title: 'Both artist roles',
-                items: [
-                    'Develop and maintain a stylized rendering approach that preserves a hand-drawn, painterly look in real time (e.g., stylized shaders, line work, and texture treatments).',
-                    'Prepare assets and simulation data (VFX caches, vertex animation textures, etc.) for the game engine, with attention to performance on PC.',
-                    'Support gameplay-facing visuals, including flight exploration, radiation/energy management, and sound-reactive or sound-based communication elements.',
-                    'Work with the project manager and concept artist to hit milestones and flag risks early.',
-                ],
-            },
+        responsibilities: [
+            'Translate concept art for ~5 levels/environments into optimized, game-ready 3D assets (flora, fauna, robotic and other “living” elements, terrain, and set pieces). 1–3 key creature assets per level, totaling 10.',
+            'An emphasis on silhouette, form, and rigging rather than detailed texturing or materials.',
+            'Develop and maintain a stylized rendering approach that preserves a hand-drawn, painterly look in real time (e.g., stylized shaders, line work, and texture treatments).',
+            'Prepare assets and simulation data (VFX caches, vertex animation textures, etc.) for the game engine, with attention to performance on PC.',
+            'Support gameplay-facing visuals, including flight exploration, radiation/energy management, and sound-reactive or sound-based communication elements.',
+            'Work with the project manager and concept artist to hit milestones and flag risks early.',
         ],
         requirements: [
             'Strong portfolio demonstrating 3D generalist or technical art work, ideally in games or animation.',
@@ -186,23 +176,13 @@ export const roles: Role[] = [
         ],
         about:
             "We're looking for a Motion Graphics / Technical Artist, one of two new artist roles, to translate the visual world of Omnivores Rule into nature-driven cinematics and game-ready effects. Omnivores Rule is a Moebius-inspired alien ecosystem game rendered in a hand-drawn, procedurally-informed style, with an interconnected, non-extractive biosphere at its center.\n\nYou'll take concept art and design documents and turn them into game-ready 3D assets, while building cinematic Houdini simulations that give the world life: wind through alien flora, drifting spores, energy and radiation fields, water, atmosphere, and creature-scale movement. You'll work closely with the Creative Technologist, the concept artist, and the 3D Generalist to keep the visual language consistent from page to screen to gameplay.",
-        responsibilityGroups: [
-            {
-                title: 'Motion Graphics / Technical Artist',
-                items: [
-                    'Take concept art and design documents and turn them into game-ready 3D assets, while building cinematic Houdini simulations that give the world life: wind through alien flora, drifting spores, energy and radiation fields, water, atmosphere, and creature-scale movement.',
-                    'Build Houdini simulations (vegetation, wind, particles, fluids, atmospheric effects, energy/radiation visuals) that feel cinematic and ecologically grounded.',
-                ],
-            },
-            {
-                title: 'Both artist roles',
-                items: [
-                    'Develop and maintain a stylized rendering approach that preserves a hand-drawn, painterly look in real time (e.g., stylized shaders, line work, and texture treatments).',
-                    'Prepare assets and simulation data (VFX caches, vertex animation textures, etc.) for the game engine, with attention to performance on PC.',
-                    'Support gameplay-facing visuals, including flight exploration, radiation/energy management, and sound-reactive or sound-based communication elements.',
-                    'Work with the project manager and concept artist to hit milestones and flag risks early.',
-                ],
-            },
+        responsibilities: [
+            'Take concept art and design documents and turn them into game-ready 3D assets, while building cinematic Houdini simulations that give the world life: wind through alien flora, drifting spores, energy and radiation fields, water, atmosphere, and creature-scale movement.',
+            'Build Houdini simulations (vegetation, wind, particles, fluids, atmospheric effects, energy/radiation visuals) that feel cinematic and ecologically grounded.',
+            'Develop and maintain a stylized rendering approach that preserves a hand-drawn, painterly look in real time (e.g., stylized shaders, line work, and texture treatments).',
+            'Prepare assets and simulation data (VFX caches, vertex animation textures, etc.) for the game engine, with attention to performance on PC.',
+            'Support gameplay-facing visuals, including flight exploration, radiation/energy management, and sound-reactive or sound-based communication elements.',
+            'Work with the project manager and concept artist to hit milestones and flag risks early.',
         ],
         requirements: [
             'Strong portfolio demonstrating 3D generalist or technical art work, ideally in games or animation.',
