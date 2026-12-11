@@ -117,39 +117,32 @@ export const roles: Role[] = [
         ],
     },
     {
-        id: 'technical-artist-3d-generalist',
-        title: '3D Generalist / Technical Artist (Houdini)',
-        type: 'Contract, part-time',
+        id: 'three-d-generalist',
+        title: '3D Generalist',
+        type: 'Contract',
         location: 'Remote',
         summary:
-            'Turn concept art into real-time game assets and cinematic, nature-driven Houdini simulations for a Moebius-inspired alien ecosystem.',
+            'Translate concept art into optimized, game-ready 3D creatures, flora, and set pieces for a Moebius-inspired alien ecosystem, with a focus on silhouette, form, and rigging.',
         details: [
-            { label: 'Timeline', value: 'January 2027 to May 2027 (supporting the mid-2027 PC beta)' },
+            { label: 'Timeframe', value: 'Jan/Feb – May 2027 (4–5 months)' },
         ],
         about:
-            "We're looking for a 3D Generalist / Technical Artist to translate the visual world of Omnivores Rule into real-time game assets and cinematic, nature-driven simulations. Omnivores Rule is a Moebius-inspired alien ecosystem game rendered in a hand-drawn, procedurally-informed style, with an interconnected, non-extractive biosphere at its center.\n\nYou'll take concept art and design documents and turn them into game-ready 3D assets, while building cinematic Houdini simulations that give the world life: wind through alien flora, drifting spores, energy and radiation fields, water, atmosphere, and creature-scale movement. You'll work closely with the Creative Technologist, the Concept Art Illustrator, the Animator, and the Storyboard Artist to keep the visual language consistent from page to screen to gameplay.",
+            "We're looking for a 3D Generalist, one of two new artist roles, to translate the visual world of Omnivores Rule into game assets. Omnivores Rule is a Moebius-inspired alien ecosystem game rendered in a hand-drawn, procedurally-informed style, with an interconnected, non-extractive biosphere at its center.\n\nYou'll take concept art and design documents and turn them into optimized 3D assets, with an emphasis on silhouette, form, and rigging rather than detailed texturing or materials. You'll work closely with the Creative Technologist, the concept artist, and the Motion Graphics / Technical Artist to keep the visual language consistent from page to screen to gameplay.",
         responsibilityGroups: [
             {
                 title: '3D Generalist',
                 items: [
                     'Translate concept art for ~5 levels/environments into optimized, game-ready 3D assets (flora, fauna, robotic and other “living” elements, terrain, and set pieces). 1–3 key creature assets per level, totaling 10.',
-                    'Rig or collaborate with the Animator on non-traditional body structures (3 legs, 7 arms, 15 joints, gyroscopic torsos, etc.).',
+                    'An emphasis on silhouette, form, and rigging rather than detailed texturing or materials.',
                 ],
             },
             {
-                title: 'Technical Artist',
-                items: [
-                    'Build Houdini simulations (vegetation, wind, particles, fluids, atmospheric effects, energy/radiation visuals) that feel cinematic and ecologically grounded.',
-                ],
-            },
-            {
-                title: 'Both',
+                title: 'Both artist roles',
                 items: [
                     'Develop and maintain a stylized rendering approach that preserves a hand-drawn, painterly look in real time (e.g., stylized shaders, line work, and texture treatments).',
                     'Prepare assets and simulation data (VFX caches, vertex animation textures, etc.) for the game engine, with attention to performance on PC.',
                     'Support gameplay-facing visuals, including flight exploration, radiation/energy management, and sound-reactive or sound-based communication elements.',
-                    'Iterate based on feedback from the Creative Technologist, BPM Executive Producer, and advisers.',
-                    'Work with the Project Manager to hit milestones and flag risks early.',
+                    'Work with the project manager and concept artist to hit milestones and flag risks early.',
                 ],
             },
         ],
@@ -161,23 +154,76 @@ export const roles: Role[] = [
             'Experience with stylized or non-photorealistic rendering, especially hand-drawn, painterly, or illustrative looks.',
             'Comfortable translating 2D concept art into 3D while staying faithful to the original style.',
             'Understanding of game optimization: polycounts, LODs, texture budgets, and performance profiling.',
-            'Able to work independently against a production schedule and take direction well.',
-            'Strong written communication and comfort with distributed, asynchronous collaboration.',
         ],
         niceToHave: [
-            'Experience with Houdini Engine, VAT workflows, or Niagara/VFX Graph.',
+            'Appreciation for Moebius, Miyazaki (Ghibli), or Green Street Pictures (Scavengers Reign, Common Side Effects).',
             'Experience with rigging or procedural animation.',
             'Interest in ecological, sci-fi, or Indigenous-futurist visual storytelling.',
-            'Appreciation for Moebius, Miyazaki (Ghibli), or Green Street Pictures (Scavengers Reign, Common Side Effects) and similar sensibilities.',
-            'Experience on grant-funded or fellowship-funded productions.',
-            'Interest in narrative mystery/puzzle games or decolonial design.',
         ],
         howToApply:
-            'Send a resume, portfolio or demo reel (Houdini simulations and real-time/game assets especially welcome), and a short note on your experience building stylized or nature-driven work.',
+            'Send a resume and portfolio or demo reel (Houdini simulations and real-time/game assets), and a short note on your experience building stylized, nature-driven work.',
         bonusQuestion:
-            'Describe a moment in media (games, film, writing, etc.) that you think captures both beauty and brutality.',
+            'Describe a moment in media that captures a feeling of breathlessness.',
         emailBody:
-            "Hi,\n\nI'm applying for the 3D Generalist / Technical Artist (Houdini) role on Omnivores Rule.\n\nPortfolio / demo reel (Houdini simulations and real-time assets):\n\nMy experience building stylized or nature-driven work:\n\nBonus question: a moment in media that captures both beauty and brutality:\n",
+            "Hi,\n\nI'm applying for the 3D Generalist role on Omnivores Rule.\n\nResume and portfolio / demo reel (Houdini simulations and real-time/game assets):\n\nMy experience building stylized, nature-driven work:\n\nBonus question: a moment in media that captures a feeling of breathlessness:\n",
+        links: [
+            {
+                label: 'Watch the game trailer',
+                url: 'https://drive.google.com/file/d/1OStZ9yQwaOmy__9RMga6WMkP0DWgB1mi/view?usp=drive_link',
+            },
+            { label: 'Steam page', url: 'https://store.steampowered.com/app/3221630/Omnivores_Rule/' },
+        ],
+    },
+    {
+        id: 'motion-graphics-technical-artist',
+        title: 'Motion Graphics / Technical Artist',
+        type: 'Contract',
+        location: 'Remote',
+        summary:
+            'Build cinematic, nature-driven Houdini simulations and prepare them for real time: wind, spores, energy fields, water, and atmosphere for a Moebius-inspired alien ecosystem.',
+        details: [
+            { label: 'Timeframe', value: 'Jan/Feb – May 2027 (4–5 months)' },
+        ],
+        about:
+            "We're looking for a Motion Graphics / Technical Artist, one of two new artist roles, to translate the visual world of Omnivores Rule into nature-driven cinematics and game-ready effects. Omnivores Rule is a Moebius-inspired alien ecosystem game rendered in a hand-drawn, procedurally-informed style, with an interconnected, non-extractive biosphere at its center.\n\nYou'll take concept art and design documents and turn them into game-ready 3D assets, while building cinematic Houdini simulations that give the world life: wind through alien flora, drifting spores, energy and radiation fields, water, atmosphere, and creature-scale movement. You'll work closely with the Creative Technologist, the concept artist, and the 3D Generalist to keep the visual language consistent from page to screen to gameplay.",
+        responsibilityGroups: [
+            {
+                title: 'Motion Graphics / Technical Artist',
+                items: [
+                    'Take concept art and design documents and turn them into game-ready 3D assets, while building cinematic Houdini simulations that give the world life: wind through alien flora, drifting spores, energy and radiation fields, water, atmosphere, and creature-scale movement.',
+                    'Build Houdini simulations (vegetation, wind, particles, fluids, atmospheric effects, energy/radiation visuals) that feel cinematic and ecologically grounded.',
+                ],
+            },
+            {
+                title: 'Both artist roles',
+                items: [
+                    'Develop and maintain a stylized rendering approach that preserves a hand-drawn, painterly look in real time (e.g., stylized shaders, line work, and texture treatments).',
+                    'Prepare assets and simulation data (VFX caches, vertex animation textures, etc.) for the game engine, with attention to performance on PC.',
+                    'Support gameplay-facing visuals, including flight exploration, radiation/energy management, and sound-reactive or sound-based communication elements.',
+                    'Work with the project manager and concept artist to hit milestones and flag risks early.',
+                ],
+            },
+        ],
+        requirements: [
+            'Strong portfolio demonstrating 3D generalist or technical art work, ideally in games or animation.',
+            'Proficiency in Houdini, including simulation (pyro, FLIP, vellum, particles) and procedural asset creation (HDAs).',
+            'Experience with a real-time engine (Unity or Unreal) and exporting Houdini work into it.',
+            'Knowledge of modeling, texturing, shading, and look development (Blender, Maya, Substance, or similar).',
+            'Experience with stylized or non-photorealistic rendering, especially hand-drawn, painterly, or illustrative looks.',
+            'Comfortable translating 2D concept art into 3D while staying faithful to the original style.',
+            'Understanding of game optimization: polycounts, LODs, texture budgets, and performance profiling.',
+        ],
+        niceToHave: [
+            'Appreciation for Moebius, Miyazaki (Ghibli), or Green Street Pictures (Scavengers Reign, Common Side Effects).',
+            'Experience with rigging or procedural animation.',
+            'Interest in ecological, sci-fi, or Indigenous-futurist visual storytelling.',
+        ],
+        howToApply:
+            'Send a resume and portfolio or demo reel (Houdini simulations and real-time/game assets), and a short note on your experience building stylized, nature-driven work.',
+        bonusQuestion:
+            'Describe a moment in media that captures a feeling of breathlessness.',
+        emailBody:
+            "Hi,\n\nI'm applying for the Motion Graphics / Technical Artist role on Omnivores Rule.\n\nResume and portfolio / demo reel (Houdini simulations and real-time/game assets):\n\nMy experience building stylized, nature-driven work:\n\nBonus question: a moment in media that captures a feeling of breathlessness:\n",
         links: [
             {
                 label: 'Watch the game trailer',
