@@ -124,6 +124,7 @@ export const roles: Role[] = [
         summary:
             'Translate concept art into optimized, game-ready 3D creatures, flora, and set pieces for a Moebius-inspired alien ecosystem, with a focus on silhouette, form, and rigging.',
         details: [
+            { label: 'Rate', value: 'Negotiable' },
             { label: 'Timeframe', value: 'Jan/Feb – May 2027 (4–5 months)' },
         ],
         about:
@@ -172,6 +173,7 @@ export const roles: Role[] = [
         summary:
             'Build cinematic, nature-driven Houdini simulations and prepare them for real time: wind, spores, energy fields, water, and atmosphere for a Moebius-inspired alien ecosystem.',
         details: [
+            { label: 'Rate', value: 'Negotiable' },
             { label: 'Timeframe', value: 'Jan/Feb – May 2027 (4–5 months)' },
         ],
         about:
